@@ -1,4 +1,4 @@
-const { suma, resta, divide, multiplica } = require('./math');
+const { suma, resta, divide, multiplicanpm } = require('./math');
 
 test('suma de 2 + 3 debe ser 5', () => {
   expect(suma(2, 3)).toBe(5);
